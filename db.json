@@ -1,0 +1,34 @@
+{
+  "veiculos": [
+    {
+      "id": "1",
+      "titulo": "Honda Civic 2020",
+      "descricao": "Carro em perfeito estado, único dono.",
+      "preco": "R$ 115.000",
+      "ano": "2020",
+      "km": "45000",
+      "contato": "(88) 99789-1533",
+      "imagem": "https://images.unsplash.com/photo-1605559424843-9e4c2287f38d?auto=format&fit=crop&q=80&w=600"
+    },
+    {
+      "id": "2",
+      "titulo": "Toyota Corolla XEi",
+      "descricao": "Sedan confortável e econômico.",
+      "preco": "R$ 120.000",
+      "ano": "2021",
+      "km": "30000",
+      "contato": "(91) 98658-6615",
+      "imagem": "https://images.unsplash.com/photo-1623869675781-80aa31012a5a?auto=format&fit=crop&q=80&w=600"
+    },
+    {
+      "id": "21e2",
+      "titulo": "Honda Civic",
+      "descricao": "Carro usado apenas uma vez",
+      "preco": "115.000",
+      "ano": "2024",
+      "km": "15000",
+      "contato": "8896963545",
+      "imagem": ""
+    }
+  ]
+}
